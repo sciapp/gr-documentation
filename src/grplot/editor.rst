@@ -66,10 +66,12 @@ other raster and vector graphics formats, including (pure) PNG, JPEG, PDF and SV
 
 |file_menu|
 
-The toolbar and the option to move elements inside the editor can be deactivated via the Modi submenu.
-The grid can also be made selectable inside the editor.
+The toolbar and the option to move elements within the editor can be deactivated via the Modi submenu.
+The grid can also be made selectable inside the editor. This menu also allows to create animations. After clicking
+on it, a dialogue box will open which allows to set up the size, fps, output format and source, as well as the
+output destination of the animation.
 
-|modi_menu|
+|modi_menu| |animation_menu|
 
 The toolbar and the option to move elements inside the editor can be deactivated via the Modi submenu. The grid can also
 be made selectable inside the editor.
@@ -124,6 +126,8 @@ element in the tree view opens the corresponding element edit window, while the 
 
 |tree_view|
 
+.. |animation_menu| image:: images/editor/animation_menu.png
+                    :width: 49%
 .. |enable_editor| image:: images/tutorial/enable_editor.png
                    :width: 49%
 .. |data_menu| image:: images/editor/data_menu.png
@@ -131,6 +135,7 @@ element in the tree view opens the corresponding element edit window, while the 
                  :width: 49%
 .. |file_menu| image:: images/editor/file_menu.png
 .. |modi_menu| image:: images/editor/modi_menu.png
+               :width: 49%
 .. |toolbar| image:: images/editor/toolbar.png
 .. |data_view| image:: images/editor/data_view.png
                :width: 69%
