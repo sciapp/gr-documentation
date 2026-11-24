@@ -12,12 +12,7 @@ representation of complex 3D scenes.
    :maxdepth: 2
    :includehidden:
 
-   about.rst
-   python.rst
-   julia.rst
-   c.rst
-   rust.rst
-   tutorials/index.rst
+   grm/index.rst
    grplot/index.rst
    examples/index.rst
    development.rst
