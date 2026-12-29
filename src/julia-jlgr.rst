@@ -3,6 +3,9 @@ jlgr Reference
 
 This module offers a simple, matlab-style API built on top of the GR package.
 
+If you need to work with several plots at the same time, or to modify plots after their creation, see
+:doc:`GRUtils <grutils/index>`, an alternative set of plotting functions that store the plots in objects.
+
 
 Output Functions
 ^^^^^^^^^^^^^^^^

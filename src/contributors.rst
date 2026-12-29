@@ -14,6 +14,10 @@ Major contributors include the following (in alphabetical order):
 
   made several contributions to qtgr and the setup.py script
 
+**Helios De Rosario**
+
+  created and maintained *GRUtils.jl*, the plotting module that is now part of GR.jl, and wrote its documentation
+
 **Malte Deckers**
 
   implemented an interpolation function

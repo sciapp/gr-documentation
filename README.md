@@ -12,3 +12,11 @@ If you want to build the documentation locally, you will need the following tool
 
 You can then clone this repository and run `make` in its root directory, which will build the documentation in the `build` subdirectory.
 
+## GRUtils
+
+The pages about the Julia module `GR.GRUtils` in `src/grutils` include docstrings and figures that are generated with GR.jl, and are kept under version control. Run the following command to update them after updating the submodule `GR.jl`, or changing the examples in `src/grutils/examples` (this requires Julia 1.9+, and an environment where the same version of GR is installed):
+
+```
+julia --project=<environment> src/gen-grutils-rst.jl
+```
+

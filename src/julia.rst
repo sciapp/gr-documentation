@@ -81,4 +81,5 @@ The Julia API for GR consists of:
 
     julia-gr.rst
     julia-jlgr.rst
+    grutils/index.rst
     julia-gr3.rst

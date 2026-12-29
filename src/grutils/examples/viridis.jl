@@ -1,0 +1,6 @@
+# Figure of the default colormap (color.rst)
+Figure((600, 200))
+heatmap(reshape(LinRange(0, 1, 256), 1, 256), colorbar=false, colormap=44, overlay_axes=true)
+yticks(0, 0)
+xticks(25.6, 1)
+xticklabels(x -> @sprintf("%0.2f", x/256))
